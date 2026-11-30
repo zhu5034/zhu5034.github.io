@@ -1,0 +1,8 @@
+---
+layout: post
+title:  "矩阵微积分"
+date:   2026-11-30 21:42:05 +0800
+categories: jekyll update
+---
+
+雅可比矩阵
